@@ -1,8 +1,8 @@
 <?php
 
-define('_AM_SYSTEM_LANGUAGES_FLAG', 'Oznaka (nije obavezno)');
+define('_AM_SYSTEM_LANGUAGES_FLAG', 'Zastava (nije obavezno)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatska zastavica (na temelju jezika)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Oznaka se dodjeljuje automatski. Odaberite lokalni PNG iz slika/zastavica da biste ga nadjačali ili obrišite naziv datoteke da biste vratili automatski odabir.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Zastava se dodjeljuje automatski. Odaberite drugu iz images/flags ili automatsku zastavu za povratak.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Preuzmite rezultate');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Preuzeto i instalirano');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP poslan pregledniku (nije instaliran)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Izvorne datoteke %d ažurirane. Izv
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Pregled koda');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrirajte prema nazivu ili kodu jezika');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Odabrano (uključujući skrivene retke):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Prikaži novim posjetiteljima jezik njihovog preglednika, ako je ovdje omogućen');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'U suprotnom novi posjetitelji vide zadani jezik. Blok za jezik i jezik u korisničkom profilu uvijek imaju prednost.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Očisti predmemoriju prijevoda');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Osvježite prijevode nakon ručnog uređivanja. Također briše svu renderiranu predmemoriju Smarty izlaza.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Predmemorije prijevoda i renderiranih Smarty izlaza su izbrisane.');
