@@ -37,3 +37,6 @@ define('_CONTINUE', 'Nastavi');
 define('XOOPS_ERROR_ENCOUNTERED', 'Greška');
 define('XOOPS_ERROR_SEE_BELOW', 'Pogledajte ispod za poruke.');
 define('_FILE_ACCESS_ERROR', 'Nije moguće pristupiti datoteci %s');
+
+// ---- scaffolded for [croatian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Prebaci navigaciju');

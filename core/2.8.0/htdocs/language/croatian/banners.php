@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Žao nam je, Flash (.swf) datoteke više nisu podr
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Odjavljeno s reklamne ploče');
+
+// ---- scaffolded for [croatian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Odjaviti se iz klijentskog područja banera?');
+define('_BANNERS_LOGGED_OUT', 'Odjavili ste se iz klijentskog područja banera.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Poslati statistiku banera %d na adresu e-pošte vašeg računa?');

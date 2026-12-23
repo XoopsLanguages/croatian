@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Korištenje');
 define('_AM_SYSTEM_ACTIVE', 'Aktivan');
 define('_AM_SYSTEM_MENUS', 'Izbornici');
 define('_AM_SYSTEM_MENUS_DESC', 'Upravljanje izbornicima za navigaciju web stranice');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Jezici');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Upravljajte instaliranim jezicima sučelja, statusom jezičnih paketa i prilagođenim prijevodima web-mjesta.');

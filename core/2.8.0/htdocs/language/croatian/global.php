@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [croatian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Prikaži lozinku');
+define('_HIDE_PASSWORD', 'Sakrij lozinku');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Račun nije spremljen: nije se mogla pročitati njegova trenutna razina. Pokušajte ponovno.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Račun nije aktiviran: njegovi zapamćeni uređaji nisu se mogli zaboraviti. Pokušajte ponovno.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Račun nije spremljen: njegovu je razinu u međuvremenu promijenio netko drugi. Ponovno učitajte račun i pokušajte opet.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Račun se nije mogao spremiti.');

@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Ako trebate više pomoći i informacija za koriš
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer paketi');
 
+
+// ---- scaffolded for [croatian] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Uređivači');
+define('_OXYGEN_DARK_MODE', 'Tamni način');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Nijedno objavljeno sigurnosno upozorenje ne odnosi se na instaliranu verziju (provjereno putem Packagista).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Provjera sigurnosnih upozorenja nije dostupna.');

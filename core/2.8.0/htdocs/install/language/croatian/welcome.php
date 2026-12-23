@@ -19,7 +19,7 @@ $content = '
 <h3>Zahtjevi</h3>
 <ul>
     <li>WWW poslužitelj (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS itd.)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 ili više, preporučuje se 8.4+</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 ili više, preporučuje se 8.5+</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 ili više, preporučuje se 8.4.5+ </li>
 </ul>
 <h3>Prije vas install</h3>

@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Dvofaktorska autentifikacija');
 define('_MD_AM_TWOFACTORMODEDSC', 'Isključeno pauzira svaku provjeru drugog faktora zadržavajući prijavu svakog člana. Neobavezno omogućuje članovima prijavu aplikacije za autentifikaciju ili kodova putem e-pošte, te provjerava već prijavljene članove.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Isključeno (pauzirano)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Neobavezno');
+
+// ---- scaffolded for [croatian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Uređivači');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Gumbi alatne trake SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Gumbi prikazani na alatnoj traci SCEditor. Zadržavaju standardni redoslijed i grupiranje; poništite oznaku gumba da biste ga sakrili. Gumb mp3 pojavljuje se samo kada je proširenje mp3 uključeno u datoteci config.php alata textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Dodaci za SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Neobavezni dodaci za SCEditor koji se učitavaju: autosave (vraća neposlani tekst), autoyoutube (pretvara zalijepljene YouTube poveznice u videozapise), plaintext (lijepljenje kao običan tekst), undo (povijest poništavanja/ponavljanja).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Omogućiti emotikone u SCEditoru?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Prikazuje gumb za emotikone i tijekom tipkanja pretvara kodove smješka u slike. Smješkovi dolaze iz Sustav > Smješkovi.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Dopustiti promjenu veličine SCEditora?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Omogućuje korisnicima da povlačenjem donjeg ruba promijene veličinu uređivača.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Povećavati SCEditor sa sadržajem?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Automatski povećava visinu uređivača kako tekst raste.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Omogućiti provjeru pravopisa u SCEditoru?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Tijekom tipkanja koristi provjeru pravopisa preglednika.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Širina SCEditora');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Zadana širina, na primjer 100% ili 600px. Modul koji postavlja vlastitu širinu zadržava je.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Visina SCEditora');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Zadana visina, na primjer 400px. Modul koji postavlja vlastitu visinu zadržava je.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Kategorija slika ispuštenih u SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID kategorije slika koja prima slike ispuštene ili zalijepljene u uređivač (vidi Sustav > Slike). 0 isključuje ovu mogućnost. Slike mogu ispuštati samo prijavljeni korisnici koji smiju učitavati u tu kategoriju.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Zadano za web-mjesto —');
